@@ -1,7 +1,7 @@
 [project]
 name = "doctor-who-ratings"
 version = "0.1.0"
-description = "Data pipeline and reference rankings for the Rating the Regenerations demo."
+description = "Data pipeline and reference rankings for the Evaluating the Episodes demo."
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Mark Bugden" }]

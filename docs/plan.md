@@ -1,4 +1,4 @@
-# Plan: Rating the Regenerations
+# Plan: Evaluating the Episodes
 
 This is the agreed plan for rebuilding this project as an interactive demo for mark-bugden.github.io. It was settled with Mark on 2026-11-17, before any code was written. The site's requirements are in `site-contract-doctor-who-ratings.md`, which lives outside this repo, and in the [demo-kit README](https://github.com/Mark-Bugden/demo-kit#readme). This document covers what we're building on top of them.
 
@@ -17,7 +17,7 @@ The project is descriptive. It makes no claims about what causes a rating.
 
 | Old notebook | New | Why |
 | --- | --- | --- |
-| Title "Directing the Doctor" | "Rating the Regenerations" | The old title rested on the directors finding, which is dropped. The slug stays `doctor-who-ratings`. |
+| Title "Directing the Doctor" | "Evaluating the Episodes" | The old title rested on the directors finding, which is dropped. The slug stays `doctor-who-ratings`. |
 | Weighted ANOVA: "directors explain ~40% of the variance" | Dropped, not redone | Several problems produce that number. The "at least 3 episodes" filter in cell 47 does nothing, because cell 48 rebuilds the lists from the unfiltered columns. Expanding writer × director pairs turns 863 episodes into about 2,660 rows, which inflates the F-tests. The model fits about 245 parameters to 863 episodes. In the classic era one director usually directed every part of a serial, so "director" mostly measures how alike a serial's parts are. And Type I ANOVA depends on the order of the terms. |
 | Doctor assigned by season | Doctor assigned by story, checked by hand | The season mapping credits *The Smugglers* and *The Tenth Planet* to Troughton instead of Hartnell, and *The Twin Dilemma* to Davison instead of Colin Baker. |
 | Unit: the episode, or the part of a classic serial | Unit: the story, as Wikipedia numbers it, in both eras | Counting parts weighted each classic Doctor by how many parts their serials had. Modern two-parters are also one story. |

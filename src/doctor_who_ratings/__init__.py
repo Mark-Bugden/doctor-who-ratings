@@ -1,1 +1,1 @@
-"""Data pipeline and reference rankings for the Rating the Regenerations demo."""
+"""Data pipeline and reference rankings for the Evaluating the Episodes demo."""
